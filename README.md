@@ -1,2 +1,2 @@
 # sistema-petshop
-Sistema de petshop para o trbalho A3
+Sistema de petshop para o trabalho da A3.
